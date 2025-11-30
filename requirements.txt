@@ -1,0 +1,9 @@
+# Deep Learning Program (PyTorch CNN)
+# Required for defining, training, and running the neural network
+torch>=2.0.0
+# Required for dataset loading (MNIST) and image transformations
+torchvision>=0.15.0
+gensim
+scipy
+nltk
+numpy
